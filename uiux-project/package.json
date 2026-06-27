@@ -1,0 +1,19 @@
+{
+  "name": "healthtrack-uiux-showcase",
+  "version": "1.0.0",
+  "description": "An interactive, fully accessible UI/UX showcase for the HealthTrack platform.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -l 3000 .",
+    "dev": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "uiux",
+    "accessibility",
+    "wcag",
+    "healthtrack",
+    "showcase"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}

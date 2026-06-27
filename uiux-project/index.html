@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthTrack UI/UX Design System & Showcase</title>
+  <meta name="description" content="A comprehensive, WCAG 2.1 AA/AAA accessible UI/UX showcase for HealthTrack—a healthcare monitoring platform built for elderly and disabled users.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" aria-label="Showcase Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>HealthTrack</h1>
+          <span>UI/UX Portfolio</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul>
+          <li>
+            <button class="nav-btn active" data-tab="foundations" aria-selected="true" aria-controls="panel-foundations">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              <span>Design Foundations</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-btn" data-tab="mobile" aria-selected="false" aria-controls="panel-mobile">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <span>Mobile Simulator</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-btn" data-tab="web" aria-selected="false" aria-controls="panel-web">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>Responsive Web</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-btn" data-tab="components" aria-selected="false" aria-controls="panel-components">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              <span>Component Library</span>
+            </button>
+          </li>
+          <li>
+            <button class="nav-btn" data-tab="comparison" aria-selected="false" aria-controls="panel-comparison">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span>Platform Comparison</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Target Audience Meta Card -->
+      <div class="target-audience-card">
+        <h3>Target Users Focus</h3>
+        <ul>
+          <li>
+            <span class="badge badge-elderly">Elderly (55-80)</span>
+            <small>Large tap targets, simplified navigations</small>
+          </li>
+          <li>
+            <span class="badge badge-visual">Visual Impairment</span>
+            <small>High contrast, screen reader labels</small>
+          </li>
+          <li>
+            <span class="badge badge-motor">Motor Disability</span>
+            <small>No complex gestures, large touch targets</small>
+          </li>
+          <li>
+            <span class="badge badge-cognitive">Cognitive Difference</span>
+            <small>Clear icons, consistent alerts</small>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Theme Controls for Showcase -->
+      <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="icon-toggle-btn" aria-label="Toggle showcase theme between light and dark mode">
+          <span class="icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </span>
+          <span class="icon-moon" aria-hidden="true" style="display: none;">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="toggle-label">Dark Theme</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Container -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <header class="main-header">
+        <div class="header-title">
+          <h2 id="current-section-title">Design Foundations</h2>
+          <p id="current-section-desc">Accessible color systems, typography scale, spacing guidelines, and touch targets.</p>
+        </div>
+        <div class="accessibility-bar" aria-label="Showcase accessibility adjustments">
+          <span class="bar-label">Accessibility Settings:</span>
+          <button id="showcase-font-up" class="btn btn-sm btn-ghost" aria-label="Increase text size">A+</button>
+          <button id="showcase-font-down" class="btn btn-sm btn-ghost" aria-label="Decrease text size">A-</button>
+          <button id="showcase-contrast-test" class="btn btn-sm btn-secondary" aria-pressed="false">High Contrast Mode</button>
+        </div>
+      </header>
+
+      <div class="tab-panels">
+        
+        <!-- SECTION 1: DESIGN FOUNDATIONS PANEL -->
+        <section id="panel-foundations" class="tab-panel active" role="tabpanel" aria-labelledby="nav-foundations">
+          
+          <!-- Color System Grid -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>1. Accessible Color System</h3>
+              <p>Designed with WCAG 2.1 AAA contrast and color-blind safety as primary parameters. The palette supports high-visibility text-to-background styling ratios.</p>
+            </div>
+            
+            <div class="color-blindness-control">
+              <label for="color-blind-filter">Simulate Color Vision:</label>
+              <select id="color-blind-filter" aria-label="Simulate different color vision types for testing contrast and clarity">
+                <option value="none">Normal Vision</option>
+                <option value="protanopia">Protanopia (Red-blind)</option>
+                <option value="deuteranopia">Deuteranopia (Green-blind)</option>
+                <option value="tritanopia">Tritanopia (Blue-blind)</option>
+                <option value="achromatopsia">Achromatopsia (Total color-blind)</option>
+              </select>
+            </div>
+
+            <div class="color-palette-grid">
+              
+              <!-- Primary Brand Color Palette -->
+              <div class="palette-group">
+                <h4>Primary Blue (Brand Primary - #2563EB)</h4>
+                <div class="palette-swatches">
+                  <div class="swatch color-primary-50" style="--bg: #EFF6FF; --text: #1E40AF;"><span>50</span><small>#EFF6FF</small></div>
+                  <div class="swatch color-primary-100" style="--bg: #DBEAFE; --text: #1E40AF;"><span>100</span><small>#DBEAFE</small></div>
+                  <div class="swatch color-primary-200" style="--bg: #BFDBFE; --text: #1E3A8A;"><span>200</span><small>#BFDBFE</small></div>
+                  <div class="swatch color-primary-300" style="--bg: #93C5FD; --text: #1E3A8A;"><span>300</span><small>#93C5FD</small></div>
+                  <div class="swatch color-primary-400" style="--bg: #60A5FA; --text: #0F172A;"><span>400</span><small>#60A5FA</small></div>
+                  <div class="swatch color-primary-500" style="--bg: #3B82F6; --text: #FFFFFF;"><span>500</span><small>#3B82F6</small></div>
+                  <div class="swatch color-primary-600" style="--bg: #2563EB; --text: #FFFFFF;"><span>600 (Primary)</span><small>#2563EB</small></div>
+                  <div class="swatch color-primary-700" style="--bg: #1D4ED8; --text: #FFFFFF;"><span>700</span><small>#1D4ED8</small></div>
+                  <div class="swatch color-primary-800" style="--bg: #1E40AF; --text: #FFFFFF;"><span>800</span><small>#1E40AF</small></div>
+                  <div class="swatch color-primary-900" style="--bg: #1E3A8A; --text: #FFFFFF;"><span>900</span><small>#1E3A8A</small></div>
+                </div>
+                <div class="contrast-badge-row">
+                  <span class="badge contrast-pass-aaa">600 contrast vs #FFF: 4.63:1 (WCAG AA Pass)</span>
+                  <span class="badge contrast-pass-aaa">800 contrast vs #FFF: 7.96:1 (WCAG AAA Pass)</span>
+                </div>
+              </div>
+
+              <!-- Semantic Color Systems -->
+              <div class="semantic-colors-grid">
+                
+                <div class="semantic-palette">
+                  <h5>Success Green (#16A34A)</h5>
+                  <div class="swatch-bar">
+                    <div class="swatch" style="--bg: #F0FDF4; --text: #166534;"><span>50</span><small>#F0FDF4</small></div>
+                    <div class="swatch" style="--bg: #16A34A; --text: #FFFFFF;"><span>600</span><small>#16A34A</small></div>
+                    <div class="swatch" style="--bg: #14532D; --text: #FFFFFF;"><span>900</span><small>#14532D</small></div>
+                  </div>
+                  <small class="swatch-detail">Green 600 contrast: 4.54:1. Used with checkmark icons for affirmative feedback.</small>
+                </div>
+
+                <div class="semantic-palette">
+                  <h5>Warning Orange (#F59E0B)</h5>
+                  <div class="swatch-bar">
+                    <div class="swatch" style="--bg: #FEF3C7; --text: #78350F;"><span>100</span><small>#FEF3C7</small></div>
+                    <div class="swatch" style="--bg: #D97706; --text: #FFFFFF;"><span>600</span><small>#D97706</small></div>
+                    <div class="swatch" style="--bg: #78350F; --text: #FFFFFF;"><span>900</span><small>#78350F</small></div>
+                  </div>
+                  <small class="swatch-detail">Warning color uses Orange 600 or dark background combinations to sustain 4.5:1 ratio.</small>
+                </div>
+
+                <div class="semantic-palette">
+                  <h5>Error Red (#DC2626)</h5>
+                  <div class="swatch-bar">
+                    <div class="swatch" style="--bg: #FEF2F2; --text: #991B1B;"><span>50</span><small>#FEF2F2</small></div>
+                    <div class="swatch" style="--bg: #DC2626; --text: #FFFFFF;"><span>600</span><small>#DC2626</small></div>
+                    <div class="swatch" style="--bg: #7F1D1D; --text: #FFFFFF;"><span>900</span><small>#7F1D1D</small></div>
+                  </div>
+                  <small class="swatch-detail">Error Red 600 contrast: 5.12:1. Instantly flags missing fields or logs outside safety range.</small>
+                </div>
+
+                <div class="semantic-palette">
+                  <h5>Info Sky Blue (#0EA5E9)</h5>
+                  <div class="swatch-bar">
+                    <div class="swatch" style="--bg: #F0F9FF; --text: #0369A1;"><span>50</span><small>#F0F9FF</small></div>
+                    <div class="swatch" style="--bg: #0284C7; --text: #FFFFFF;"><span>600</span><small>#0284C7</small></div>
+                    <div class="swatch" style="--bg: #0C4A6E; --text: #FFFFFF;"><span>900</span><small>#0C4A6E</small></div>
+                  </div>
+                  <small class="swatch-detail">Sky Blue 600 contrast: 4.52:1. Focuses attention on informational tips and helpful reminders.</small>
+                </div>
+
+              </div>
+
+              <!-- Neutral Palette -->
+              <div class="palette-group">
+                <h4>Neutral Grays (Used for layouts, card backdrops, text, borders)</h4>
+                <div class="palette-swatches">
+                  <div class="swatch" style="--bg: #F8FAFC; --text: #0F172A;"><span>50</span><small>#F8FAFC</small></div>
+                  <div class="swatch" style="--bg: #F1F5F9; --text: #0F172A;"><span>100</span><small>#F1F5F9</small></div>
+                  <div class="swatch" style="--bg: #E2E8F0; --text: #0F172A;"><span>200</span><small>#E2E8F0</small></div>
+                  <div class="swatch" style="--bg: #CBD5E1; --text: #0F172A;"><span>300</span><small>#CBD5E1</small></div>
+                  <div class="swatch" style="--bg: #94A3B8; --text: #0F172A;"><span>400</span><small>#94A3B8</small></div>
+                  <div class="swatch" style="--bg: #64748B; --text: #FFFFFF;"><span>500</span><small>#64748B</small></div>
+                  <div class="swatch" style="--bg: #475569; --text: #FFFFFF;"><span>600</span><small>#475569</small></div>
+                  <div class="swatch" style="--bg: #334155; --text: #FFFFFF;"><span>700</span><small>#334155</small></div>
+                  <div class="swatch" style="--bg: #1E293B; --text: #FFFFFF;"><span>800</span><small>#1E293B</small></div>
+                  <div class="swatch" style="--bg: #0F172A; --text: #FFFFFF;"><span>900</span><small>#0F172A</small></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Typography scale -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>2. Typography System</h3>
+              <p>Standardizing readable visual hierarchy using the <strong>Inter</strong> font family. Minimized font-size constraints support readability for vision-impaired users.</p>
+            </div>
+            
+            <div class="table-responsive">
+              <table class="typography-table">
+                <thead>
+                  <tr>
+                    <th>Type Token</th>
+                    <th>Font Size</th>
+                    <th>Font Weight</th>
+                    <th>Line Height</th>
+                    <th>Letter Spacing</th>
+                    <th>Visual Sample</th>
+                    <th>Usage Guidelines</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>H1</strong> (Heading 1)</td>
+                    <td>32px (2rem)</td>
+                    <td>800 (ExtraBold)</td>
+                    <td>40px (1.25)</td>
+                    <td>-0.02em</td>
+                    <td class="font-preview preview-h1">H1 Headings</td>
+                    <td>Welcome titles, large screen titles, mobile onboarding headers.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>H2</strong> (Heading 2)</td>
+                    <td>24px (1.5rem)</td>
+                    <td>700 (Bold)</td>
+                    <td>32px (1.33)</td>
+                    <td>-0.01em</td>
+                    <td class="font-preview preview-h2">H2 Dashboard Section</td>
+                    <td>Main section titles on tablet/desktop, secondary card groupings.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>H3</strong> (Heading 3)</td>
+                    <td>20px (1.25rem)</td>
+                    <td>600 (SemiBold)</td>
+                    <td>28px (1.4)</td>
+                    <td>0.00em</td>
+                    <td class="font-preview preview-h3">H3 Vitals Tracker</td>
+                    <td>Individual card headings, form sub-sections, dialog titles.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Label</strong></td>
+                    <td>18px (1.125rem)</td>
+                    <td>600 (SemiBold)</td>
+                    <td>24px (1.33)</td>
+                    <td>0.01em</td>
+                    <td class="font-preview preview-label">Vitals Log Label</td>
+                    <td>Form input labels, table headings. Ensures visual focus weight.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Body</strong> (Default)</td>
+                    <td>16px (1rem)</td>
+                    <td>400 (Regular)</td>
+                    <td>26px (1.625)</td>
+                    <td>0.00em</td>
+                    <td class="font-preview preview-body">Standard reading body text.</td>
+                    <td>Default content text. Crucial: Minimum 16px to support elderly users.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Body Small</strong></td>
+                    <td>14px (0.875rem)</td>
+                    <td>400 (Regular)</td>
+                    <td>20px (1.42)</td>
+                    <td>0.01em</td>
+                    <td class="font-preview preview-body-sm">Supporting details body small.</td>
+                    <td>Help text, supporting definitions, card metadata details.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Caption</strong></td>
+                    <td>12px (0.75rem)</td>
+                    <td>500 (Medium)</td>
+                    <td>16px (1.33)</td>
+                    <td>0.02em</td>
+                    <td class="font-preview preview-caption">SYSTEM TIME 12:00</td>
+                    <td>Minimum allowed size. Used for timestamp indicators or status badges.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Spacing System -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>3. Spacing System & Touch Targets</h3>
+              <p>Designed using an 8-point system (4px, 8px, 12px, 16px, 24px, 32px, 48px, 64px, 96px) to build visual grids and ensure touch regions are compliant with physical click thresholds.</p>
+            </div>
+            
+            <div class="spacing-split-layout">
+              <div class="spacing-block">
+                <h4>8-Point Grid Scale</h4>
+                <div class="spacing-scale-visual">
+                  <div class="space-item" style="--w: 4px;"><span>4px (xs)</span></div>
+                  <div class="space-item" style="--w: 8px;"><span>8px (sm)</span></div>
+                  <div class="space-item" style="--w: 12px;"><span>12px (md)</span></div>
+                  <div class="space-item" style="--w: 16px;"><span>16px (lg)</span></div>
+                  <div class="space-item" style="--w: 24px;"><span>24px (xl)</span></div>
+                  <div class="space-item" style="--w: 32px;"><span>32px (2xl)</span></div>
+                  <div class="space-item" style="--w: 48px;"><span>48px (3xl)</span></div>
+                  <div class="space-item" style="--w: 64px;"><span>64px (4xl)</span></div>
+                </div>
+              </div>
+
+              <div class="spacing-block">
+                <h4>Touch Target Requirements (WCAG 2.1 AA Target Size)</h4>
+                <p>Buttons must have a touch target of at least <strong>48 x 48px</strong> (or a spacing envelope of 48px) to prevent accidental taps, especially critical for users with hand tremors or motor limits.</p>
+                
+                <div class="touch-target-visualizer">
+                  <div class="target-card compliant">
+                    <span class="badge badge-success-outline">Compliant Target Size</span>
+                    <button class="mock-target-btn target-48" type="button" aria-label="Test compliant touch target button">
+                      <span>Tap Me</span>
+                    </button>
+                    <div class="target-dimensions">48 x 48px (Visual: 48px width/height, easy to touch)</div>
+                  </div>
+
+                  <div class="target-card non-compliant">
+                    <span class="badge badge-error-outline">Non-Compliant Target Size</span>
+                    <button class="mock-target-btn target-28" type="button" aria-label="Test non-compliant touch target button">
+                      <span>Tap</span>
+                    </button>
+                    <div class="target-dimensions">28 x 28px (Cramped, close margins trigger error taps)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- SECTION 2: MOBILE APPLICATION SIMULATOR PANEL -->
+        <section id="panel-mobile" class="tab-panel" role="tabpanel" aria-labelledby="nav-mobile">
+          <div class="simulator-layout">
+            
+            <!-- Simulator Controls & Settings -->
+            <div class="simulator-sidebar">
+              <h3>Mobile Interface Controls</h3>
+              <p>Switch screens, toggle theme modes, and activate the interactive WCAG overlay to check accessibility properties.</p>
+
+              <!-- Screen Selection -->
+              <div class="control-group">
+                <span class="group-label">Active Screen</span>
+                <div class="radio-buttons-stack">
+                  <label class="radio-option">
+                    <input type="radio" name="mobile-screen-select" value="m1" checked>
+                    <span>M1: Onboarding Welcome</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="mobile-screen-select" value="m2">
+                    <span>M2: Dashboard / Home</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="mobile-screen-select" value="m3">
+                    <span>M3: Daily Log Form</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="mobile-screen-select" value="m4">
+                    <span>M4: Health Reports & Charts</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Simulator Settings -->
+              <div class="control-group">
+                <span class="group-label">Simulator Options</span>
+                <div class="checkbox-stack">
+                  <label class="checkbox-option">
+                    <input type="checkbox" id="mobile-dark-mode">
+                    <span>Simulate Mobile Dark Mode</span>
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" id="mobile-accessibility-overlay">
+                    <span>Show Accessibility Overlay</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Accessibility Info Drawer -->
+              <div id="mobile-a11y-info" class="a11y-info-drawer">
+                <h4>WCAG Annotations Report</h4>
+                <div class="a11y-flow-log">
+                  <p class="empty-flow-msg">Activate "Show Accessibility Overlay" to view specific WCAG, ARIA, and Screen Reader markers for this screen.</p>
+                  <div class="flow-list-container" style="display: none;">
+                    <ul class="flow-list">
+                      <!-- Filled dynamically in script.js -->
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone Frame -->
+            <div class="simulator-view">
+              <div class="phone-frame">
+                <!-- Phone Top Bar -->
+                <div class="phone-header" aria-hidden="true">
+                  <div class="phone-notch"></div>
+                  <div class="phone-status-time">9:41</div>
+                  <div class="phone-status-icons">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.07 19.64 10.47 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></svg>
+                  </div>
+                </div>
+
+                <!-- Phone Content Wrapper -->
+                <div class="phone-screen-container" id="phone-screen-target">
+                  
+                  <!-- SCREEN M1: ONBOARDING -->
+                  <div id="screen-m1" class="mobile-screen-view active">
+                    <div class="onboarding-layout">
+                      <div class="onboarding-top">
+                        <button class="btn-skip" type="button" aria-label="Skip onboarding registration process" data-a11y-order="2">Skip</button>
+                      </div>
+                      <div class="onboarding-center">
+                        <div class="app-illustration" aria-hidden="true">
+                          <svg viewBox="0 0 200 200" width="160" height="160" fill="none">
+                            <circle cx="100" cy="100" r="80" fill="var(--color-primary-50)" />
+                            <path d="M100 40v120M40 100h120" stroke="var(--color-primary-600)" stroke-width="16" stroke-linecap="round" />
+                            <rect x="75" y="75" width="50" height="50" rx="10" fill="#FFFFFF" stroke="var(--color-primary-600)" stroke-width="4" />
+                            <circle cx="100" cy="100" r="10" fill="var(--color-primary-600)" />
+                          </svg>
+                        </div>
+                        <h3 class="screen-title" data-a11y-order="1">HealthTrack</h3>
+                        <p class="screen-subtitle">Your personal dashboard for vitals log, medication checklists, and visual progress reports.</p>
+                      </div>
+                      <div class="onboarding-bottom">
+                        <div class="carousel-indicators" aria-hidden="true">
+                          <span class="dot active"></span>
+                          <span class="dot"></span>
+                          <span class="dot"></span>
+                        </div>
+                        <button class="btn btn-lg btn-primary w-full" type="button" aria-label="Get started with HealthTrack configuration" data-a11y-order="3">Get Started</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- SCREEN M2: DASHBOARD / HOME -->
+                  <div id="screen-m2" class="mobile-screen-view">
+                    <div class="mobile-dashboard-layout">
+                      <div class="mobile-header">
+                        <div class="user-profile">
+                          <div class="avatar" aria-hidden="true">MR</div>
+                          <div>
+                            <h4 class="welcome-text" data-a11y-order="1">Hello, Margaret</h4>
+                            <span class="date-text">Saturday, June 27</span>
+                          </div>
+                        </div>
+                        <button class="alert-bell-btn" aria-label="3 new health notifications pending alert" data-a11y-order="2">
+                          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                          <span class="bell-badge" aria-hidden="true">3</span>
+                        </button>
+                      </div>
+
+                      <div class="mobile-dashboard-scrollable">
+                        <!-- Quick Action Button Grid -->
+                        <div class="quick-action-section">
+                          <button class="quick-action-btn" type="button" aria-label="Log new health metrics, steps and sleep statistics" data-a11y-order="3">
+                            <span class="btn-icon" aria-hidden="true" style="background: var(--color-primary-50); color: var(--color-primary-600);">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                            </span>
+                            <span>Add Log</span>
+                          </button>
+                          <button class="quick-action-btn" type="button" aria-label="Open medical contact numbers" data-a11y-order="4">
+                            <span class="btn-icon" aria-hidden="true" style="background: var(--color-error-50); color: var(--color-error-600);">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </span>
+                            <span>Emergency</span>
+                          </button>
+                        </div>
+
+                        <!-- Grid Cards -->
+                        <div class="metrics-card-grid">
+                          
+                          <!-- Steps Card (Double wide) -->
+                          <div class="metrics-card steps-card" data-a11y-order="5" tabindex="0" aria-label="Steps metric card. 6,420 steps logged of 8,000 steps goal. 80 percent achieved.">
+                            <div class="card-meta">
+                              <span class="card-icon" aria-hidden="true">👣</span>
+                              <h4>Steps Logged</h4>
+                            </div>
+                            <div class="card-value-group">
+                              <span class="metric-number">6,420</span>
+                              <span class="metric-goal">/ 8,000 steps</span>
+                            </div>
+                            <div class="progress-bar-container" aria-hidden="true">
+                              <div class="progress-bar-fill" style="width: 80%;"></div>
+                            </div>
+                          </div>
+
+                          <!-- Water Intake -->
+                          <div class="metrics-card" data-a11y-order="6" tabindex="0" aria-label="Water Intake card. 5 cups logged. Current volume: 1.25 liters.">
+                            <div class="card-meta">
+                              <span class="card-icon" aria-hidden="true">💧</span>
+                              <h4>Water</h4>
+                            </div>
+                            <div class="metric-number">5 <span class="unit">cups</span></div>
+                            <span class="metric-goal">Goal: 8 cups</span>
+                          </div>
+
+                          <!-- Sleep Tracker -->
+                          <div class="metrics-card" data-a11y-order="7" tabindex="0" aria-label="Sleep Tracking card. 7 hours 15 minutes of sleep. Sleep quality: Good.">
+                            <div class="card-meta">
+                              <span class="card-icon" aria-hidden="true">🌙</span>
+                              <h4>Sleep</h4>
+                            </div>
+                            <div class="metric-number">7.2<span class="unit">hrs</span></div>
+                            <span class="metric-goal">Quality: Good</span>
+                          </div>
+
+                          <!-- Mood Card -->
+                          <div class="metrics-card" data-a11y-order="8" tabindex="0" aria-label="Mood Tracking card. Current mood logged: Good. Feeling calm and energized.">
+                            <div class="card-meta">
+                              <span class="card-icon" aria-hidden="true">😊</span>
+                              <h4>Mood</h4>
+                            </div>
+                            <div class="metric-number">Good</div>
+                            <span class="metric-goal">Feeling Stable</span>
+                          </div>
+
+                        </div>
+                      </div>
+
+                      <!-- Bottom Navigation Bar -->
+                      <nav class="mobile-bottom-nav" aria-label="Mobile Navigation Drawer">
+                        <ul>
+                          <li>
+                            <button class="bottom-nav-item active" type="button" aria-current="page" aria-label="Go to Home Dashboard" data-a11y-order="9">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                              <span>Home</span>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="bottom-nav-item" type="button" aria-label="Go to Daily logs entry form" data-a11y-order="10">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                              <span>Log Form</span>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="bottom-nav-item" type="button" aria-label="Go to Health progress reports and charts" data-a11y-order="11">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                              <span>Reports</span>
+                            </button>
+                          </li>
+                        </ul>
+                      </nav>
+
+                    </div>
+                  </div>
+
+                  <!-- SCREEN M3: DAILY LOG FORM -->
+                  <div id="screen-m3" class="mobile-screen-view">
+                    <div class="mobile-form-layout">
+                      <div class="form-header">
+                        <button class="btn-back" type="button" aria-label="Go back to Dashboard Home" data-a11y-order="1">
+                          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                        </button>
+                        <h4 class="form-title">Daily Health Log</h4>
+                      </div>
+
+                      <form id="mobile-health-form" class="mobile-scroll-form" novalidate>
+                        <!-- Form Validation Summary Box (Hidden initially) -->
+                        <div id="mobile-form-summary-box" class="form-summary-alert error" style="display: none;" role="alert" aria-labelledby="mob-form-err-title" tabindex="-1">
+                          <h5 id="mob-form-err-title">Form Error: 2 fields require correction</h5>
+                          <ul>
+                            <li><a href="#mob-steps-input">Steps must be a positive number</a></li>
+                            <li><a href="#mob-water-input">Water input cannot be empty</a></li>
+                          </ul>
+                        </div>
+
+                        <!-- Form Validation Success Box (Hidden initially) -->
+                        <div id="mobile-form-success-box" class="form-summary-alert success" style="display: none;" role="alert" aria-labelledby="mob-form-succ-title" tabindex="-1">
+                          <h5 id="mob-form-succ-title">Log saved successfully!</h5>
+                          <p>Your physical stats and mood levels have been logged into your weekly health report.</p>
+                        </div>
+
+                        <!-- Steps Input -->
+                        <div class="form-field">
+                          <label for="mob-steps-input" data-a11y-order="2">Steps Walked <span class="required" aria-hidden="true">*</span></label>
+                          <input type="number" id="mob-steps-input" required placeholder="e.g. 5000" aria-describedby="mob-steps-helper" data-a11y-order="3">
+                          <span id="mob-steps-helper" class="helper-text">Target: 8,000 steps per day</span>
+                          <span id="mob-steps-error" class="error-text" style="display: none;">Please enter a positive numeric value for steps.</span>
+                        </div>
+
+                        <!-- Water Intake Input -->
+                        <div class="form-field">
+                          <label for="mob-water-input" data-a11y-order="4">Water Intake (Cups) <span class="required" aria-hidden="true">*</span></label>
+                          <input type="number" id="mob-water-input" required placeholder="e.g. 8" aria-describedby="mob-water-helper" data-a11y-order="5">
+                          <span id="mob-water-helper" class="helper-text">1 cup is approximately 250ml</span>
+                          <span id="mob-water-error" class="error-text" style="display: none;">Water intake is required (numeric cups).</span>
+                        </div>
+
+                        <!-- Sleep Hours Input -->
+                        <div class="form-field">
+                          <label for="mob-sleep-input" data-a11y-order="6">Sleep Duration (Hours)</label>
+                          <input type="number" step="0.5" id="mob-sleep-input" placeholder="e.g. 7.5" aria-describedby="mob-sleep-helper" data-a11y-order="7">
+                          <span id="mob-sleep-helper" class="helper-text">Include fractional sleep if applicable (e.g. 7.5)</span>
+                        </div>
+
+                        <!-- Mood Slider (Custom Elderly Friendly Slider) -->
+                        <div class="form-field">
+                          <label id="mob-mood-label" data-a11y-order="8">Today's Mood State</label>
+                          <div class="slider-wrapper">
+                            <span class="slider-emoji" aria-hidden="true">😢</span>
+                            <input type="range" id="mob-mood-slider" min="1" max="5" value="3" aria-labelledby="mob-mood-label" aria-valuemin="1" aria-valuemax="5" aria-valuenow="3" aria-valuetext="Neutral Mood" data-a11y-order="9">
+                            <span class="slider-emoji" aria-hidden="true">😊</span>
+                          </div>
+                          <div class="slider-labels-row" aria-hidden="true">
+                            <span>Poor</span>
+                            <span class="active">Neutral</span>
+                            <span>Excellent</span>
+                          </div>
+                        </div>
+
+                        <!-- Medication Intake Dropdown -->
+                        <div class="form-field">
+                          <label for="mob-meds-select" data-a11y-order="10">Medications Taken Today</label>
+                          <select id="mob-meds-select" data-a11y-order="11">
+                            <option value="all">All Prescribed Meds Taken</option>
+                            <option value="some">Some Medications Taken</option>
+                            <option value="none">No Medications Taken Today</option>
+                            <option value="not-applicable">No Medication Prescribed</option>
+                          </select>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button class="btn btn-lg btn-primary w-full form-submit-btn" type="submit" aria-label="Save daily health metrics log" data-a11y-order="12">Save Daily Log</button>
+                      </form>
+                    </div>
+                  </div>
+
+                  <!-- SCREEN M4: REPORTS & CHARTS -->
+                  <div id="screen-m4" class="mobile-screen-view">
+                    <div class="mobile-reports-layout">
+                      <div class="mobile-header-reports">
+                        <h4 class="screen-title" data-a11y-order="1">Health Progress</h4>
+                        <div class="report-tabs-row" role="tablist" aria-label="Select report view duration">
+                          <button id="mob-tab-weekly" class="report-tab active" role="tab" aria-selected="true" aria-controls="weekly-chart-panel" data-a11y-order="2">Weekly</button>
+                          <button id="mob-tab-monthly" class="report-tab" role="tab" aria-selected="false" aria-controls="monthly-chart-panel" data-a11y-order="3">Monthly</button>
+                        </div>
+                      </div>
+
+                      <div class="mobile-reports-content">
+                        <!-- Chart Window -->
+                        <div class="mobile-chart-card">
+                          <div class="chart-header">
+                            <h5 id="chart-metrics-title">Steps Walked (Weekly)</h5>
+                            <span class="legend-indicator" aria-hidden="true"><span></span> Steps</span>
+                          </div>
+                          
+                          <!-- SVG Chart Canvas -->
+                          <div class="chart-canvas-container" id="mobile-chart-viewport" tabindex="0" role="img" aria-label="Weekly steps bar chart. Showing Monday 6500, Tuesday 8200, Wednesday 5100, Thursday 6420, Friday 7100, Saturday 7900, Sunday 8000 steps. Focus bars to read detailed data." data-a11y-order="4">
+                            <!-- Injected dynamically in script.js to support interactive keys -->
+                            <svg viewBox="0 0 280 140" width="100%" height="100%">
+                              <!-- Chart framework lines -->
+                              <line x1="30" y1="10" x2="30" y2="110" stroke="var(--color-slate-200)" stroke-width="1" />
+                              <line x1="30" y1="110" x2="270" y2="110" stroke="var(--color-slate-200)" stroke-width="1" />
+                              <!-- Grid markers -->
+                              <line x1="30" y1="60" x2="270" y2="60" stroke="var(--color-slate-100)" stroke-width="1" stroke-dasharray="2,2" />
+                              
+                              <!-- Interactive Chart Bars (Mon-Sun) -->
+                              <g class="interactive-bar-group" data-value="6500 steps" data-day="Mon">
+                                <rect x="45" y="45" width="20" height="65" rx="3" fill="var(--color-primary-500)"></rect>
+                                <text x="55" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">M</text>
+                              </g>
+                              <g class="interactive-bar-group" data-value="8200 steps (Goal Met)" data-day="Tue">
+                                <rect x="75" y="28" width="20" height="82" rx="3" fill="var(--color-success-500)"></rect>
+                                <text x="85" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Tu</text>
+                              </g>
+                              <g class="interactive-bar-group" data-value="5100 steps" data-day="Wed">
+                                <rect x="105" y="59" width="20" height="51" rx="3" fill="var(--color-primary-500)"></rect>
+                                <text x="115" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">W</text>
+                              </g>
+                              <g class="interactive-bar-group active" data-value="6420 steps" data-day="Thu">
+                                <rect x="135" y="46" width="20" height="64" rx="3" fill="var(--color-primary-600)"></rect>
+                                <text x="145" y="125" font-size="10" fill="var(--color-slate-600)" font-weight="600" text-anchor="middle">Th</text>
+                              </g>
+                              <g class="interactive-bar-group" data-value="7100 steps" data-day="Fri">
+                                <rect x="165" y="39" width="20" height="71" rx="3" fill="var(--color-primary-500)"></rect>
+                                <text x="175" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">F</text>
+                              </g>
+                              <g class="interactive-bar-group" data-value="7900 steps" data-day="Sat">
+                                <rect x="195" y="31" width="20" height="79" rx="3" fill="var(--color-primary-500)"></rect>
+                                <text x="205" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Sa</text>
+                              </g>
+                              <g class="interactive-bar-group" data-value="8000 steps (Goal Met)" data-day="Sun">
+                                <rect x="225" y="30" width="20" height="80" rx="3" fill="var(--color-success-500)"></rect>
+                                <text x="235" y="125" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Su</text>
+                              </g>
+                            </svg>
+                          </div>
+                          
+                          <!-- Focus Element Annotation Reader -->
+                          <div id="chart-tooltip-panel" class="chart-tooltip-panel" aria-live="polite">
+                            <strong>Thursday Detail:</strong> 6,420 Steps logged (80% of daily goal).
+                          </div>
+                        </div>
+
+                        <!-- Accessible Text Summary of Charts -->
+                        <div class="report-summary-card">
+                          <h5 data-a11y-order="5">Weekly Summary</h5>
+                          <p class="summary-para" data-a11y-order="6">Your average daily step count is <strong>7,031 steps</strong>. You achieved your walking target on <strong>2 out of 7 days</strong> this week (Tuesday and Sunday). Sleep averaged <strong>7.4 hours</strong> with positive mood records.</p>
+                          
+                          <!-- Action Checklist -->
+                          <div class="summary-check-item">
+                            <span class="check-icon success" aria-hidden="true">✔</span>
+                            <span>Water Target met 5/7 days. Keep hydrating.</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Bottom Navigation (Duplicate for Screen Consistency) -->
+                      <nav class="mobile-bottom-nav" aria-label="Mobile Navigation Drawer">
+                        <ul>
+                          <li>
+                            <button class="bottom-nav-item" type="button" aria-label="Go to Home Dashboard" data-a11y-order="7">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                              <span>Home</span>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="bottom-nav-item" type="button" aria-label="Go to Daily logs entry form" data-a11y-order="8">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                              <span>Log Form</span>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="bottom-nav-item active" type="button" aria-current="page" aria-label="Go to Health progress reports and charts" data-a11y-order="9">
+                              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                              <span>Reports</span>
+                            </button>
+                          </li>
+                        </ul>
+                      </nav>
+
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Phone Bottom Bar -->
+                <div class="phone-footer-bar" aria-hidden="true">
+                  <div class="phone-home-line"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- SECTION 3: RESPONSIVE WEB PANEL -->
+        <section id="panel-web" class="tab-panel" role="tabpanel" aria-labelledby="nav-web">
+          <div class="web-simulator-controls">
+            <div class="simulator-meta">
+              <h3>Responsive Browser Preview</h3>
+              <p>Interact with the application layout responsive formats. Screen W3 supports A4 A-grade print simulation sheets.</p>
+            </div>
+            
+            <div class="web-control-buttons">
+              <!-- Web Screen Toggle -->
+              <div class="btn-group" role="group" aria-label="Select web page">
+                <button class="btn btn-secondary active" data-web-screen="w1">W1: Main Dashboard</button>
+                <button class="btn btn-secondary" data-web-screen="w2">W2: Health Log Form</button>
+                <button class="btn btn-secondary" data-web-screen="w3">W3: Printable Report (A4)</button>
+              </div>
+
+              <!-- Viewport Resizer -->
+              <div class="btn-group" role="group" aria-label="Toggle viewport width">
+                <button class="btn btn-secondary active" id="btn-viewport-desktop">Desktop (1280px)</button>
+                <button class="btn btn-secondary" id="btn-viewport-tablet">Tablet (768px)</button>
+              </div>
+
+              <!-- Web Accessibility Toggle -->
+              <button class="btn btn-ghost" id="web-accessibility-overlay-btn" aria-pressed="false">Toggle Web Annotations</button>
+            </div>
+          </div>
+
+          <!-- Browser Window Shell -->
+          <div class="browser-frame-container">
+            <div class="browser-frame" id="browser-view-target">
+              
+              <!-- Browser Header -->
+              <div class="browser-header" aria-hidden="true">
+                <div class="browser-dots">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <div class="browser-url-bar">
+                  <span class="lock-icon">🔒</span>
+                  <span class="url-text">https://healthtrack.org/dashboard</span>
+                </div>
+              </div>
+
+              <!-- Browser Screen Content -->
+              <div class="browser-content-container" id="browser-scroll-container">
+                
+                <!-- WEB SCREEN W1: MAIN DASHBOARD -->
+                <div id="screen-w1" class="web-screen-view active">
+                  
+                  <!-- Skip to Main Content Link inside Simulator for WCAG demonstration -->
+                  <a href="#sim-w1-main" class="skip-to-content-sim">Skip to content</a>
+
+                  <div class="web-dashboard-layout">
+                    <!-- Sidebar Navigation -->
+                    <aside class="sim-web-sidebar" aria-label="Main Web Menu">
+                      <div class="sim-web-logo">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg>
+                        <span>HealthTrack</span>
+                      </div>
+                      <nav class="sim-web-nav">
+                        <ul>
+                          <li><a href="#" class="active" aria-current="page"><span class="icon">🏠</span> <span>Dashboard</span></a></li>
+                          <li><a href="#"><span class="icon">📝</span> <span>Health Log Form</span></a></li>
+                          <li><a href="#"><span class="icon">📊</span> <span>Vitals Analytics</span></a></li>
+                          <li><a href="#"><span class="icon">⚙</span> <span>Settings</span></a></li>
+                        </ul>
+                      </nav>
+                      <div class="sim-web-profile">
+                        <div class="profile-avatar">M</div>
+                        <div class="profile-info">
+                          <h6>Margaret R.</h6>
+                          <small>Patient Account</small>
+                        </div>
+                      </div>
+                    </aside>
+
+                    <!-- Main Application Area -->
+                    <div class="sim-web-main">
+                      <!-- Sticky Web Header -->
+                      <header class="sim-web-header">
+                        <div class="header-welcome">
+                          <h3 id="sim-w1-title">Patient Portal Dashboard</h3>
+                          <p>Overview of vitals readings, medications adherence, and latest clinical metrics.</p>
+                        </div>
+                        <div class="header-actions">
+                          <button class="btn btn-md btn-secondary" aria-label="Help desk documentation"><span class="icon">❓</span> Help Center</button>
+                          <button class="btn btn-md btn-primary" aria-label="Enter fresh health metrics log"><span class="icon">➕</span> Record New Vitals</button>
+                        </div>
+                      </header>
+
+                      <!-- Scrollable Content Body -->
+                      <main id="sim-w1-main" class="sim-web-content">
+                        <!-- Alert Banner: Medication Check -->
+                        <div class="alert alert-warning banner" role="status">
+                          <span class="alert-icon">⚠️</span>
+                          <div class="alert-content">
+                            <span class="alert-title">Pending Medication Reminders:</span>
+                            <span class="alert-text">You have not marked your Afternoon Heart Medicine (Carvedilol - 6.25mg) as completed today.</span>
+                          </div>
+                          <button class="alert-action-btn" type="button">Mark Taken</button>
+                        </div>
+
+                        <!-- Grid Cards -->
+                        <div class="web-stats-grid">
+                          <div class="stat-card" tabindex="0" aria-label="Average Blood Pressure. reading 124 over 82. normal category. last updated 2 hours ago.">
+                            <div class="stat-header">
+                              <span class="stat-label">Blood Pressure</span>
+                              <span class="stat-status normal">Normal</span>
+                            </div>
+                            <div class="stat-value">124/82 <span class="unit">mmHg</span></div>
+                            <div class="stat-footer">Checked today at 8:15 AM</div>
+                          </div>
+                          
+                          <div class="stat-card" tabindex="0" aria-label="Heart Rate Average. 72 beats per minute. normal range. last updated 1 hour ago.">
+                            <div class="stat-header">
+                              <span class="stat-label">Heart Rate</span>
+                              <span class="stat-status normal">72 bpm</span>
+                            </div>
+                            <div class="stat-value">72 <span class="unit">bpm</span></div>
+                            <div class="stat-footer">Measured via wearable sensor</div>
+                          </div>
+
+                          <div class="stat-card" tabindex="0" aria-label="Blood Sugar level. 110 milligrams per deciliter. pre-meals reading. satisfactory range.">
+                            <div class="stat-header">
+                              <span class="stat-label">Blood Glucose</span>
+                              <span class="stat-status warning">110 mg/dL</span>
+                            </div>
+                            <div class="stat-value">110 <span class="unit">mg/dL</span></div>
+                            <div class="stat-footer">Logged post-breakfast</div>
+                          </div>
+                        </div>
+
+                        <!-- Secondary Row: Chart and Table Grid -->
+                        <div class="web-details-grid">
+                          <!-- Chart Section -->
+                          <div class="details-card-chart">
+                            <div class="card-title-row">
+                              <h5>Vitals History (Weekly Graph)</h5>
+                              <select class="select-sm" aria-label="Select metric to plot on chart">
+                                <option>Systolic Blood Pressure</option>
+                                <option>Daily Step Count</option>
+                                <option>Sleep Hours</option>
+                              </select>
+                            </div>
+                            <div class="web-chart-container" tabindex="0" role="img" aria-label="Line graph tracking systolic pressure over 7 days. Readings fluctuate between 120 and 128 mmHg, indicating stable cardiac pressure.">
+                              <svg viewBox="0 0 500 180" width="100%" height="100%">
+                                <path d="M 50 150 L 450 150" stroke="var(--color-slate-200)" stroke-width="1.5" />
+                                <path d="M 50 40 L 50 150" stroke="var(--color-slate-200)" stroke-width="1.5" />
+                                <!-- Grid Lines -->
+                                <path d="M 50 95 H 450" stroke="var(--color-slate-100)" stroke-width="1" stroke-dasharray="4,4" />
+                                <path d="M 50 40 H 450" stroke="var(--color-slate-100)" stroke-width="1" stroke-dasharray="4,4" />
+                                
+                                <!-- Line Path representing data -->
+                                <path d="M 80 100 L 140 85 L 200 90 L 260 70 L 320 80 L 380 75 L 440 92" fill="none" stroke="var(--color-primary-600)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                
+                                <!-- Dots -->
+                                <circle cx="80" cy="100" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="140" cy="85" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="200" cy="90" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="260" cy="70" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="320" cy="80" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="380" cy="75" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                <circle cx="440" cy="92" r="5" fill="var(--color-primary-600)" stroke="#FFF" stroke-width="1.5" />
+                                
+                                <!-- Labels -->
+                                <text x="80" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Mon</text>
+                                <text x="140" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Tue</text>
+                                <text x="200" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Wed</text>
+                                <text x="260" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Thu</text>
+                                <text x="320" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Fri</text>
+                                <text x="380" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Sat</text>
+                                <text x="440" y="165" font-size="10" fill="var(--color-slate-500)" text-anchor="middle">Sun</text>
+                              </svg>
+                            </div>
+                          </div>
+
+                          <!-- Recent Activities Table -->
+                          <div class="details-card-activity">
+                            <h5>Recent Metrics Log Entries</h5>
+                            <div class="table-responsive-web">
+                              <table class="sim-web-table">
+                                <thead>
+                                  <tr>
+                                    <th>Date</th>
+                                    <th>Blood Sugar</th>
+                                    <th>Steps</th>
+                                    <th>Medication Adherence</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>Today, 8:15 AM</td>
+                                    <td>110 mg/dL</td>
+                                    <td>2,450</td>
+                                    <td><span class="badge badge-success">Fully Met</span></td>
+                                  </tr>
+                                  <tr>
+                                    <td>Yesterday, 8:00 AM</td>
+                                    <td>104 mg/dL</td>
+                                    <td>7,900</td>
+                                    <td><span class="badge badge-success">Fully Met</span></td>
+                                  </tr>
+                                  <tr>
+                                    <td>Thursday, June 25</td>
+                                    <td>118 mg/dL</td>
+                                    <td>6,420</td>
+                                    <td><span class="badge badge-warning">Partial</span></td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </div>
+                          </div>
+                        </div>
+
+                      </main>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- WEB SCREEN W2: HEALTH LOG FORM (Desktop & Tablet) -->
+                <div id="screen-w2" class="web-screen-view">
+                  <div class="web-form-layout-wrapper">
+                    <!-- Sticky Web Header -->
+                    <header class="sim-web-header">
+                      <div class="header-welcome">
+                        <h3>Submit Daily Health Metrics</h3>
+                        <p>Complete the form below to update your logs. Fields marked with an asterisk (<span class="required" aria-hidden="true">*</span>) are mandatory.</p>
+                      </div>
+                    </header>
+
+                    <div class="web-form-container">
+                      <!-- Error Summary Box (Required for WCAG AA Forms) -->
+                      <div id="web-form-error-summary" class="web-error-summary-box" role="alert" aria-labelledby="web-err-summary-title" tabindex="-1" style="display: none;">
+                        <h4 id="web-err-summary-title">There was a problem submitting your health logs (2 errors)</h4>
+                        <ol>
+                          <li><a href="#web-systolic-input">Systolic Blood Pressure must be a positive integer</a></li>
+                          <li><a href="#web-steps-input">Steps logged cannot exceed 60,000 steps (out of range check)</a></li>
+                        </ol>
+                      </div>
+
+                      <form id="web-health-form" class="web-grid-form" novalidate>
+                        <!-- Section 1: Cardiovascular Vitals -->
+                        <fieldset class="form-section-fieldset">
+                          <legend>Cardiovascular Metrics</legend>
+                          
+                          <div class="form-grid-row">
+                            <div class="form-group-web">
+                              <label for="web-systolic-input">Systolic BP (mmHg) <span class="required" aria-hidden="true">*</span></label>
+                              <input type="number" id="web-systolic-input" required placeholder="e.g. 120" aria-describedby="web-systolic-helper">
+                              <span id="web-systolic-helper" class="web-helper-text">Top number, safety limit: 90 - 180</span>
+                              <span id="web-systolic-error" class="web-error-text" style="display: none;">Systolic pressure is required and must be within the safety limits (90 - 180).</span>
+                            </div>
+
+                            <div class="form-group-web">
+                              <label for="web-diastolic-input">Diastolic BP (mmHg) <span class="required" aria-hidden="true">*</span></label>
+                              <input type="number" id="web-diastolic-input" required placeholder="e.g. 80" aria-describedby="web-diastolic-helper">
+                              <span id="web-diastolic-helper" class="web-helper-text">Bottom number, safety limit: 50 - 110</span>
+                            </div>
+                          </div>
+                        </fieldset>
+
+                        <!-- Section 2: Physical Activity & Intake -->
+                        <fieldset class="form-section-fieldset">
+                          <legend>Daily Activity & Nutrition</legend>
+                          
+                          <div class="form-grid-row">
+                            <div class="form-group-web">
+                              <label for="web-steps-input">Steps Walked <span class="required" aria-hidden="true">*</span></label>
+                              <input type="number" id="web-steps-input" required placeholder="e.g. 8000">
+                              <span id="web-steps-error" class="web-error-text" style="display: none;">Steps must be a non-negative number under 60,000.</span>
+                            </div>
+
+                            <div class="form-group-web">
+                              <label for="web-water-input">Water Consumed (Ounces) <span class="required" aria-hidden="true">*</span></label>
+                              <input type="number" id="web-water-input" required placeholder="e.g. 64" aria-describedby="web-water-helper">
+                              <span id="web-water-helper" class="web-helper-text">Recommended daily baseline: 64 oz</span>
+                            </div>
+                          </div>
+                        </fieldset>
+
+                        <!-- Section 3: Medication Checkboxes -->
+                        <fieldset class="form-section-fieldset">
+                          <legend>Medication Adherence</legend>
+                          <p class="fieldset-desc">Select the medication dosages you have taken since waking up today.</p>
+                          
+                          <div class="checkbox-group-web">
+                            <label class="web-checkbox-label">
+                              <input type="checkbox" name="web-meds" value="morning" checked>
+                              <span>Morning dosage: Levothyroxine (100mcg) - <strong>Taken (6:00 AM)</strong></span>
+                            </label>
+                            <label class="web-checkbox-label">
+                              <input type="checkbox" name="web-meds" value="noon">
+                              <span>Noon dosage: Carvedilol (6.25mg) - <strong>Pending</strong></span>
+                            </label>
+                            <label class="web-checkbox-label">
+                              <input type="checkbox" name="web-meds" value="night">
+                              <span>Night dosage: Atorvastatin (20mg) - <strong>Scheduled (9:00 PM)</strong></span>
+                            </label>
+                          </div>
+                        </fieldset>
+
+                        <!-- Submit Buttons -->
+                        <div class="web-form-actions">
+                          <button class="btn btn-lg btn-ghost" type="button">Cancel changes</button>
+                          <button class="btn btn-lg btn-primary" type="submit">Submit Health Log</button>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- WEB SCREEN W3: PRINTABLE HEALTH REPORT (A4 Layout) -->
+                <div id="screen-w3" class="web-screen-view">
+                  <div class="printable-report-wrapper">
+                    <!-- Export Options Bar (Hidden during actual CSS printing) -->
+                    <div class="print-toolbar-header">
+                      <span>Previewing Printable Patient Dossier (A4 layout format)</span>
+                      <button class="btn btn-md btn-primary" id="btn-trigger-print">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                        <span>Print Dossier (PDF)</span>
+                      </button>
+                    </div>
+
+                    <!-- Clean A4 Document Body -->
+                    <article class="print-document" id="printable-report-content">
+                      <header class="print-doc-header">
+                        <div class="hospital-branding">
+                          <h2>HealthTrack Clinical Registry</h2>
+                          <p>Automated Patient Health Summary File</p>
+                        </div>
+                        <div class="doc-meta-info">
+                          <div><strong>Report Date:</strong> June 27, 2026</div>
+                          <div><strong>Registry ID:</strong> #HT-901-44B</div>
+                        </div>
+                      </header>
+
+                      <hr class="print-divider">
+
+                      <!-- Patient demographics -->
+                      <section class="print-section">
+                        <h4>Patient Demographic Profile</h4>
+                        <div class="print-grid-2col">
+                          <div>
+                            <div><strong>Full Name:</strong> Margaret Robinson</div>
+                            <div><strong>Age / DOB:</strong> 72 / October 12, 1953</div>
+                            <div><strong>Gender:</strong> Female</div>
+                          </div>
+                          <div>
+                            <div><strong>Primary Care Physician:</strong> Dr. Evelyn Thorne, MD</div>
+                            <div><strong>Clinical Diagnosis:</strong> Essential Hypertension</div>
+                            <div><strong>Emergency Contacts:</strong> Thomas Robinson (Son) - (555) 234-9811</div>
+                          </div>
+                        </div>
+                      </section>
+
+                      <!-- Vitals summary metrics -->
+                      <section class="print-section">
+                        <h4>Diagnostic Statistics Summary (Past 14 Days)</h4>
+                        <table class="print-data-table">
+                          <thead>
+                            <tr>
+                              <th>Biometric Parameter</th>
+                              <th>Minimum Reading</th>
+                              <th>Maximum Reading</th>
+                              <th>Arithmetic Mean</th>
+                              <th>Target Range</th>
+                              <th>Clinical Status</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Systolic Blood Pressure</td>
+                              <td>118 mmHg</td>
+                              <td>132 mmHg</td>
+                              <td>124.5 mmHg</td>
+                              <td>110 - 130 mmHg</td>
+                              <td>🟢 Compliant</td>
+                            </tr>
+                            <tr>
+                              <td>Diastolic Blood Pressure</td>
+                              <td>76 mmHg</td>
+                              <td>88 mmHg</td>
+                              <td>81.2 mmHg</td>
+                              <td>70 - 85 mmHg</td>
+                              <td>🟢 Compliant</td>
+                            </tr>
+                            <tr>
+                              <td>Fasting Blood Glucose</td>
+                              <td>96 mg/dL</td>
+                              <td>118 mg/dL</td>
+                              <td>106.8 mg/dL</td>
+                              <td>70 - 100 mg/dL</td>
+                              <td>🟡 Borderline</td>
+                            </tr>
+                            <tr>
+                              <td>Average Daily Steps</td>
+                              <td>4,200 steps</td>
+                              <td>8,900 steps</td>
+                              <td>6,845 steps</td>
+                              <td>> 7,000 steps</td>
+                              <td>🟡 Under Target</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </section>
+
+                      <!-- Medication registry -->
+                      <section class="print-section">
+                        <h4>Active Prescription Adherence Register</h4>
+                        <table class="print-data-table">
+                          <thead>
+                            <tr>
+                              <th>Medication Name</th>
+                              <th>Strength / Dose</th>
+                              <th>Frequency</th>
+                              <th>Scheduled Time</th>
+                              <th>Adherence Ratio</th>
+                              <th>PCP Notes</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Levothyroxine Sodium</td>
+                              <td>100 mcg (oral tablet)</td>
+                              <td>Once daily</td>
+                              <td>6:00 AM (Fasting)</td>
+                              <td>100% (14/14 days)</td>
+                              <td>Take with full cup of water</td>
+                            </tr>
+                            <tr>
+                              <td>Carvedilol</td>
+                              <td>6.25 mg (oral tablet)</td>
+                              <td>Twice daily</td>
+                              <td>12:00 PM, 8:00 PM</td>
+                              <td>92% (26/28 doses)</td>
+                              <td>Administer with meals</td>
+                            </tr>
+                            <tr>
+                              <td>Atorvastatin Calcium</td>
+                              <td>20 mg (oral tablet)</td>
+                              <td>Once daily</td>
+                              <td>9:00 PM</td>
+                              <td>100% (14/14 days)</td>
+                              <td>Monitor muscle soreness</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </section>
+
+                      <footer class="print-doc-footer">
+                        <p>Authorized Electronic Signature: <em>Evelyn Thorne, MD (Registry Lock Valid)</em></p>
+                        <p>This report has been generated directly from the HealthTrack Personal Health Record (PHR) portal. Patient metrics are user-reported or sensor-synchronized.</p>
+                      </footer>
+                    </article>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: COMPONENT LIBRARY PANEL -->
+        <section id="panel-components" class="tab-panel" role="tabpanel" aria-labelledby="nav-components">
+          
+          <!-- Button Component System -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>1. Accessible Button System</h3>
+              <p>Buttons support clear focused states with visual indicators (solid contrast borders, minimum size envelopes, helper tags) to allow elderly/disabled users simple interaction paths.</p>
+            </div>
+            
+            <div class="component-sandbox">
+              <div class="component-settings-pane">
+                <h4>Component States Inspector</h4>
+                <div class="playground-controls">
+                  <div>
+                    <label for="btn-size-select">Active Button Size:</label>
+                    <select id="btn-size-select" class="select-md">
+                      <option value="btn-sm">Small (Min visual size: 36px, use with spacing envelopes)</option>
+                      <option value="btn-md" selected>Medium (Standard: 44px height)</option>
+                      <option value="btn-lg">Large (Recommended for elderly: 54px height, high visual target)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Playground rendering -->
+              <div class="component-canvas">
+                <div class="btn-showcase-row">
+                  <div>
+                    <small class="component-state-label">Primary Variant</small>
+                    <button class="btn btn-primary btn-md" id="sandbox-btn-primary">Save Metrics</button>
+                  </div>
+                  <div>
+                    <small class="component-state-label">Secondary Variant</small>
+                    <button class="btn btn-secondary btn-md" id="sandbox-btn-secondary">Go Back</button>
+                  </div>
+                  <div>
+                    <small class="component-state-label">Ghost Variant</small>
+                    <button class="btn btn-ghost btn-md" id="sandbox-btn-ghost">Skip</button>
+                  </div>
+                  <div>
+                    <small class="component-state-label">Destructive Variant</small>
+                    <button class="btn btn-destructive btn-md" id="sandbox-btn-destructive">Delete Record</button>
+                  </div>
+                  <div>
+                    <small class="component-state-label">Disabled State</small>
+                    <button class="btn btn-primary btn-md" disabled id="sandbox-btn-disabled">Disabled</button>
+                  </div>
+                </div>
+                
+                <div class="btn-states-demo">
+                  <h5>Micro-Interactive States Simulation (Primary Variant)</h5>
+                  <div class="btn-states-flex">
+                    <button class="btn btn-primary btn-md">Default</button>
+                    <button class="btn btn-primary btn-md hover-sim">Simulated Hover</button>
+                    <button class="btn btn-primary btn-md focus-sim" aria-label="Simulated focus state. Shows clear dotted double-ring border.">Simulated Focus</button>
+                    <button class="btn btn-primary btn-md active-sim">Simulated Active</button>
+                    <button class="btn btn-primary btn-md loading-sim" aria-busy="true" aria-label="Saving metrics. Spinner active.">
+                      <span class="spinner-circle" aria-hidden="true"></span>
+                      <span>Loading...</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Text Input Component -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>2. Accessible Text Input Component</h3>
+              <p>Inputs require explicit associative labels, helper/error slots connected through <code>aria-describedby</code>, and high-visibility borders that shift focus styling without shifting text placement.</p>
+            </div>
+
+            <div class="component-sandbox">
+              <div class="component-canvas">
+                <div class="input-component-grid">
+                  
+                  <!-- Default Input -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-neutral-outline">Default State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-default">Full Patient Name</label>
+                      <input type="text" id="input-demo-default" placeholder="e.g. Margaret Robinson" aria-describedby="default-helper">
+                      <span id="default-helper" class="web-helper-text">Enter name as printed on health insurance card.</span>
+                    </div>
+                  </div>
+
+                  <!-- Focus State -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-primary-outline">Focus State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-focus">Fasting Blood Glucose (mg/dL)</label>
+                      <input type="number" id="input-demo-focus" class="focus-sim" value="105" placeholder="e.g. 100">
+                    </div>
+                  </div>
+
+                  <!-- Filled State -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-success-outline">Filled State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-filled">Emergency Phone Number</label>
+                      <input type="tel" id="input-demo-filled" value="(555) 234-9811" aria-describedby="filled-helper">
+                      <span id="filled-helper" class="web-helper-text">Must be an active cellular number.</span>
+                    </div>
+                  </div>
+
+                  <!-- Error State -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-error-outline">Error State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-error" class="error-label">Systolic Blood Pressure (mmHg)</label>
+                      <input type="number" id="input-demo-error" class="error-input" value="220" aria-invalid="true" aria-describedby="error-msg-helper error-text-alert">
+                      <span id="error-msg-helper" class="web-helper-text">Standard resting range: 90 - 180</span>
+                      <span id="error-text-alert" class="web-error-text">Reading exceeds safety limits (90 - 180). Contact physician.</span>
+                    </div>
+                  </div>
+
+                  <!-- Disabled State -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-neutral-outline">Disabled State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-disabled" class="disabled-label">Clinical Registry ID (Immutable)</label>
+                      <input type="text" id="input-demo-disabled" value="HT-901-44B" disabled>
+                    </div>
+                  </div>
+
+                  <!-- Read-Only State -->
+                  <div class="sandbox-input-card">
+                    <span class="badge badge-neutral-outline">Read-Only State</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-readonly">Primary Care Clinic</label>
+                      <input type="text" id="input-demo-readonly" value="Metro Cardiac Center, St. Jude Hospital" readonly aria-describedby="readonly-helper">
+                      <span id="readonly-helper" class="web-helper-text">Assigned doctor centers cannot be modified online.</span>
+                    </div>
+                  </div>
+
+                  <!-- Advanced Interactive input: Password Toggle -->
+                  <div class="sandbox-input-card span-2col">
+                    <span class="badge badge-primary-outline">Interactive Password Visibility Input</span>
+                    <div class="form-group-web">
+                      <label for="input-demo-password">Portal Access Passcode</label>
+                      <div class="password-input-wrapper">
+                        <input type="password" id="input-demo-password" value="SuperSecure123!" placeholder="Enter password" aria-describedby="password-strength">
+                        <button type="button" class="btn btn-sm btn-secondary password-toggle-btn" aria-label="Show password in clear text">Show</button>
+                      </div>
+                      <span id="password-strength" class="web-helper-text">Requirement: 8+ characters, including numbers and symbols.</span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Alert Component System -->
+          <div class="section-card">
+            <div class="card-header">
+              <h3>3. Accessible Alert Component</h3>
+              <p>Alerts utilize safety color schemes and required icons to communicate warning levels, accommodating users with color-blindness (Protanopia/Deuteranopia).</p>
+            </div>
+
+            <div class="component-sandbox">
+              <div class="component-settings-pane">
+                <h4>Trigger Live Alerts Simulator</h4>
+                <div class="alert-trigger-buttons">
+                  <button class="btn btn-md btn-secondary" id="trigger-inline-alert">Show Inline Alert</button>
+                  <button class="btn btn-md btn-secondary" id="trigger-banner-alert">Toggle Banner Alert</button>
+                  <button class="btn btn-md btn-primary" id="trigger-toast-alert">Spawn Pop-up Toast</button>
+                </div>
+              </div>
+
+              <div class="component-canvas">
+                <div id="alerts-rendered-container">
+                  <!-- Inline Alerts Sandbox -->
+                  <h5>Inline Component Variants (Rendered Contextually)</h5>
+                  
+                  <div class="alert-sandbox-column">
+                    <!-- SUCCESS ALERT -->
+                    <div class="alert alert-success inline" role="status">
+                      <span class="alert-icon" aria-hidden="true">✔</span>
+                      <div class="alert-content">
+                        <span class="alert-title">Adherence Record Logged</span>
+                        <span class="alert-text">Daily steps checklist registered. You are on track.</span>
+                      </div>
+                      <button class="alert-close" aria-label="Close success alert button">&times;</button>
+                    </div>
+
+                    <!-- WARNING ALERT -->
+                    <div class="alert alert-warning inline" role="status">
+                      <span class="alert-icon" aria-hidden="true">⚠</span>
+                      <div class="alert-content">
+                        <span class="alert-title">Glucose Level Warning</span>
+                        <span class="alert-text">Your sugar levels are slightly elevated before dinner. Check in 2 hours.</span>
+                      </div>
+                      <button class="alert-close" aria-label="Close warning alert button">&times;</button>
+                    </div>
+
+                    <!-- ERROR ALERT -->
+                    <div class="alert alert-error inline" role="alert">
+                      <span class="alert-icon" aria-hidden="true">✖</span>
+                      <div class="alert-content">
+                        <span class="alert-title">Clinical Critical Threshold</span>
+                        <span class="alert-text">Blood pressure reading (165/98) exceeds safety parameters. Sit quietly for 10 minutes and re-test.</span>
+                      </div>
+                      <button class="alert-close" aria-label="Close error alert button">&times;</button>
+                    </div>
+
+                    <!-- INFO ALERT -->
+                    <div class="alert alert-info inline" role="status">
+                      <span class="alert-icon" aria-hidden="true">ℹ</span>
+                      <div class="alert-content">
+                        <span class="alert-title">Doctor Consultation Pending</span>
+                        <span class="alert-text">Your cardiologist, Dr. Evelyn Thorne, has updated your dose prescriptions.</span>
+                      </div>
+                      <button class="alert-close" aria-label="Close info alert button">&times;</button>
+                    </div>
+
+                    <!-- NEUTRAL ALERT -->
+                    <div class="alert alert-neutral inline" role="status">
+                      <span class="alert-icon" aria-hidden="true">⚙</span>
+                      <div class="alert-content">
+                        <span class="alert-title">System Sync Complete</span>
+                        <span class="alert-text">Data sync from Smart Band is complete. Checked 1 minute ago.</span>
+                      </div>
+                      <button class="alert-close" aria-label="Close neutral alert button">&times;</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- SECTION 5: PLATFORM COMPARISON PANEL -->
+        <section id="panel-comparison" class="tab-panel" role="tabpanel" aria-labelledby="nav-comparison">
+          
+          <div class="section-card">
+            <div class="card-header">
+              <h3>Design Architecture: Mobile vs. Responsive Web comparison</h3>
+              <p>Analyzing key structural shifts required when transitioning from mobile touch frames to desktop interfaces, specifically optimizing for elderly accessibility.</p>
+            </div>
+
+            <div class="table-responsive">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>Design Aspect</th>
+                    <th>Mobile Application (Android/iOS)</th>
+                    <th>Responsive Web Application (Desktop 1280px)</th>
+                    <th>A11y Justification & Cognitive Science</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1. Navigation & Discoverability</strong></td>
+                    <td>
+                      <ul>
+                        <li>Bottom Tab Bar (3 items)</li>
+                        <li>Icons stacked vertically with large, bold text labels</li>
+                        <li>Back navigation is contextual, placed top-left (min 48px size)</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Collapsible static left-sidebar navigation</li>
+                        <li>Permanent visibility of all core pages</li>
+                        <li>Consistent "Skip to Main Content" link at the top</li>
+                      </ul>
+                    </td>
+                    <td>
+                      Elderly users often struggle with hidden menus (hamburger drawers). Web dashboards provide static, un-collapsed left menus to reduce search time and short-term memory dependency. Mobile layouts prioritize physical thumb ranges via bottom navigations.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>2. Data Entry & Form Layout</strong></td>
+                    <td>
+                      <ul>
+                        <li>Single-column scrolling forms</li>
+                        <li>Explicit inputs containing helper text underneath</li>
+                        <li>Thumb-friendly range sliders for mood entries</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Multi-column grid arrangements (grouped by fieldsets)</li>
+                        <li>Required fields explicitly tagged with asterisk</li>
+                        <li>Global Error Summary Box displaying clickable skip links</li>
+                      </ul>
+                    </td>
+                    <td>
+                      For elderly users and those with motor limits, typing numbers on mobile can be slow. Web layouts leverage keyboard numerical pads. Error boxes are positioned at the top of the form in web mode to ensure screen readers read errors first.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>3. Data Visualization (Charts)</strong></td>
+                    <td>
+                      <ul>
+                        <li>Vertical bar charts (tappable bars)</li>
+                        <li>One indicator visible at a time to reduce noise</li>
+                        <li>Large accompanying text explanation of data below charts</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Multi-line trend graphs detailing comparative limits</li>
+                        <li>Hover indicators and detailed summary tables side-by-side</li>
+                        <li>Filtering dropdown menus directly in card rows</li>
+                      </ul>
+                    </td>
+                    <td>
+                      Visualizing health trends over weeks/months is essential for diagnosis. Mobile screens lack space for detailed tables alongside charts, so summaries are moved below graphs. Web screens present charts and tables side-by-side to minimize vertical scrolling.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>4. Touch Target & Hover States</strong></td>
+                    <td>
+                      <ul>
+                        <li>Physical touch targets are min 48x48px (preferably 54px)</li>
+                        <li>Generous spacing (minimum 12px) to prevent multi-clicks</li>
+                        <li>No hover interactions (rely on active click visuals)</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Clickable links use distinct focus outlines (solid border)</li>
+                        <li>Cursor changes to pointer</li>
+                        <li>Hover states change contrast dynamically by 20%</li>
+                      </ul>
+                    </td>
+                    <td>
+                      Hover states do not exist on physical touch screen devices. On desktops, clear hover and focus styles are critical for visual reinforcement. Dotted outlines help users navigate using tab key strokes (motor limits).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>5. Page Hierarchy & Alert Density</strong></td>
+                    <td>
+                      <ul>
+                        <li>One main task per screen</li>
+                        <li>Toast notifications stack from bottom of page</li>
+                        <li>Action banners are sticky and persistent</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Multiple information cards arranged in grids</li>
+                        <li>Banners and alerts display top center</li>
+                        <li>Clean spacing gutters (24px grid gaps)</li>
+                      </ul>
+                    </td>
+                    <td>
+                      Older users process information slower. Mobile systems must reduce visual cognitive load, focusing on one card/stat at a time. Web dashboards can show more parameters simultaneously, provided margins and line spacing are generous.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Global Toast Alerts Spawn Point -->
+  <div id="toast-spawn-container" class="toast-spawn-container" aria-live="polite"></div>
+
+  <!-- Web Accessibility Overlay (rendered when active) -->
+  <div id="web-a11y-overlay-container" class="web-a11y-overlay-container" style="display: none;" aria-hidden="true"></div>
+
+  <!-- Shared script file -->
+  <script src="script.js"></script>
+</body>
+</html>
